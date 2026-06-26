@@ -1,0 +1,15 @@
+{
+  "name": "scramble-bot-sop",
+  "version": "1.0.0",
+  "description": "Telegram Scramble bot (edukasi SOP / istilah operasional) untuk Railway",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
